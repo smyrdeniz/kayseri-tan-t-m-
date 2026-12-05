@@ -1,2 +1,2 @@
-# kayseri-tan-t-m-
+# kayseri-tanitim
 tanıtım sayfası
